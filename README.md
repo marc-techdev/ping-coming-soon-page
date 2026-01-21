@@ -11,13 +11,6 @@ Users should be able to:
 - Submit their email address using an `input` field.
 - Receive an error message when the `form` is submitted if the input is empty or formatted incorrectly.
 
-### Links
-
-- Solution URL: [https://github.com/your-username/your-repo-name](https://github.com/your-username/your-repo-name)
-- Live Site URL: [https://your-username.github.io/your-repo-name/](https://your-username.github.io/your-repo-name/)
-
-## My process
-
 ### Built with
 
 - **Semantic HTML5** - For accessibility and SEO.
