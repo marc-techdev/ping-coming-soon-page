@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/* 1. Import the Font from Google Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;600;700&display=swap');
+@theme {
+    /* 2. Custom Colors */
+    --color-primary: hsl(223, 87%, 63%);
+    --color-secondary-blue: hsl(223, 100%, 88%);
+    --color-secondary-red: hsl(354, 100%, 66%);
+    --color-neutral-400: hsl(0, 0%, 59%);
+    --color-neutral-950: hsl(209, 33%, 12%);
+    /* 3. Custom Breakpoints */
+    --breakpoint-mobile: 375px;
+    --breakpoint-desktop: 1440px;
+    /* 4. Custom Typography */
+    --font-libre: "Libre Franklin", sans-serif;
+    --text-body: 20px;
+}
+
+
+/* 5. Base Styles */
+
+@layer base {
+    body {
+        font-family: var(--font-libre);
+        font-size: var(--text-body);
+        color: var(--color-neutral-950);
+    }
+}
+
+
+/* 6. Utility classes for colors */
+
+@layer utilities {
+    /* Primary */
+    .text-primary {
+        color: var(--color-primary);
+    }
+    .bg-primary {
+        background-color: var(--color-primary);
+    }
+    /* Secondary */
+    .text-secondary-blue {
+        color: var(--color-secondary-blue);
+    }
+    .bg-secondary-blue {
+        background-color: var(--color-secondary-blue);
+    }
+    .text-secondary-red {
+        color: var(--color-secondary-red);
+    }
+    .bg-secondary-red {
+        background-color: var(--color-secondary-red);
+    }
+    /* Neutral */
+    .text-neutral-400 {
+        color: var(--color-neutral-400);
+    }
+    .bg-neutral-400 {
+        background-color: var(--color-neutral-400);
+    }
+    .text-neutral-950 {
+        color: var(--color-neutral-950);
+    }
+    .bg-neutral-950 {
+        background-color: var(--color-neutral-950);
+    }
+    /* Font weights */
+    .font-light {
+        font-weight: 300;
+    }
+    .font-semibold {
+        font-weight: 600;
+    }
+    .font-bold {
+        font-weight: 700;
+    }
+}
+
+
+/* 7. Optional Responsive Helpers */
+
+@media (min-width: var(--breakpoint-mobile)) {
+    .mobile\:text-body {
+        font-size: var(--text-body);
+    }
+}
+
+@media (min-width: var(--breakpoint-desktop)) {
+    .desktop\:text-body {
+        font-size: var(--text-body);
+    }
+}
